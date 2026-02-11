@@ -1,0 +1,109 @@
+juddeliciousAdminPanel/
+├── app/
+│ ├── Http/
+│ │ └── Controllers/
+│ │ ├── Admin/
+│ │ │ ├── AnalyticsController.php
+│ │ │ ├── DashboardController.php
+│ │ │ ├── OrderController.php
+│ │ │ ├── ProductController.php
+│ │ │ └── UserController.php
+│ │ ├── Auth/
+│ │ │ └── AuthController.php (Empty)
+│ │ ├── CartController.php
+│ │ ├── CheckoutController.php
+│ │ ├── EventController.php
+│ │ ├── PageController.php
+│ │ └── PaymentController.php (Empty - ⚠️ Needs Implementation)
+│ ├── Models/
+│ │ ├── Order.php
+│ │ ├── OrderItem.php
+│ │ ├── Product.php
+│ │ └── User.php
+│ └── Providers/
+│ └── AppServiceProvider.php
+├── bootstrap/
+│ ├── cache/
+│ └── providers.php
+├── config/
+│ ├── app.php
+│ ├── auth.php
+│ ├── cache.php
+│ ├── database.php
+│ ├── filesystems.php
+│ ├── logging.php
+│ ├── mail.php
+│ ├── queue.php
+│ ├── services.php
+│ └── session.php
+├── database/
+│ ├── factories/
+│ │ └── UserFactory.php
+│ ├── migrations/
+│ │ ├── 0001_01_01_000000_create_users_table.php
+│ │ ├── 0001_01_01_000001_create_cache_table.php
+│ │ ├── 0001_01_01_000002_create_jobs_table.php
+│ │ ├── 2026_01_09_150712_create_admins_table.php
+│ │ ├── 2026_01_22_122058_create_products_table.php
+│ │ ├── 2026_01_22_122100_create_orders_table.php
+│ │ └── 2026_01_22_122102_create_order_items_table.php
+│ ├── seeders/
+│ │ └── DatabaseSeeder.php
+│ └── database.sqlite
+├── public/
+│ ├── favicon.ico
+│ ├── index.php
+│ └── robots.txt
+├── resources/
+│ ├── css/
+│ │ └── app.css
+│ ├── js/
+│ │ ├── app.js
+│ │ └── bootstrap.js
+│ └── views/
+│ ├── admin/
+│ │ ├── users/
+│ │ │ └── index.blade.php
+│ │ ├── services/
+│ │ │ └── index.blade.php
+│ │ ├── products/
+│ │ │ ├── create.blade.php
+│ │ │ ├── edit.blade.php
+│ │ │ └── index.blade.php
+│ │ ├── orders/
+│ │ │ ├── index.blade.php
+│ │ │ └── show.blade.php
+│ │ ├── analytics.blade.php
+│ │ ├── dashboard.blade.php
+│ │ └── login.blade.php
+│ ├── auth/
+│ │ ├── forgot-password.blade.php
+│ │ ├── login.blade.php
+│ │ └── register.blade.php
+│ ├── dashboard/
+│ │ ├── index.blade.php
+│ │ ├── orders.blade.php
+│ │ └── profile.blade.php
+│ ├── layouts/
+│ │ ├── admin.blade.php
+│ │ └── app.blade.php
+│ └── pages/
+│ ├── about.blade.php
+│ ├── cart.blade.php
+│ ├── checkout.blade.php
+│ ├── contact.blade.php
+│ ├── events.blade.php
+│ ├── home.blade.php
+│ ├── menu.blade.php
+│ ├── product-details.blade.php
+│ └── success.blade.php
+├── routes/
+│ ├── admin.php (Empty)
+│ ├── auth.php (Empty)
+│ ├── console.php
+│ └── web.php
+├── .env
+├── composer.json
+├── package.json
+├── README.md
+└── vite.config.js
